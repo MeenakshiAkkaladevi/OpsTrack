@@ -1,0 +1,10 @@
+{
+  "description": "Manage incidents from reporting through resolution with priority insights, team assignment, status tracking, and analytics for efficient enterprise operations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
